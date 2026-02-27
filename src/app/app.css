@@ -1,0 +1,60 @@
+.info_users {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-image: url('/img/limitless.gif'); /* ou /assets/img/... */
+    background-size: cover;
+}
+
+.info_users:hover {
+    transform: translateY(-20px);
+    box-shadow: 0 12px 25px rgba(0, 88, 100, 0.466);
+}
+
+.info_users h2 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    color: #fbfdff;
+    border-left: 4px solid #1b7e8f;
+    padding-left: 10px;
+}
+
+.info_users p {
+    margin: 0;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.info_users i {
+    color: #dde6ff;
+    font-style: normal;
+    font-weight: 500;
+    font-size: large;
+}
+
+.photo_user {
+    width: 90px;
+    height: 90px;
+    margin: 0px 0px;
+    border-left: 4px solid #1b878f;
+}
+
+.info
+{
+   max-width: 500px;
+    margin: auto;
+    padding: 5px 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hyperlinks_img
+{
+    margin: 0px 10px;
+    height: 15px;
+}
